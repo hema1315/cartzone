@@ -1,0 +1,15 @@
+{
+    "string": "hema",
+    "number": 100,
+    "country": {
+        "egypt": "alex",
+        "austria": "vienna"
+    },
+    "arr": [
+        "html",
+        "css",
+        "js"
+    ],
+    "boolean": true,
+    "null": null
+}

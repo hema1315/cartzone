@@ -1,0 +1,359 @@
+
+:root {
+    --bg-color: #f9fafb;
+    --second-bg-color: #ffffff;
+    --text-color: #111827;
+    --main-color: #f59e0b;
+}
+
+nav {
+    width: 100%;
+    background: var(--second-bg-color);
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.07);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  
+  nav .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.4rem 3.2rem;
+    gap: 2rem;
+  }
+  
+
+  nav .left_nav {
+    display: flex;
+    align-items: center;
+    gap: 2.4rem;
+    flex-shrink: 0;
+  }
+  
+  nav .left_nav .title {
+    font-size: 2.2rem;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    cursor: pointer;
+    color: var(--text-color);
+    line-height: 1;
+  }
+  
+  nav .left_nav .title_span {
+    color: var(--main-color);
+  }
+  
+  nav .left_nav .products {
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: var(--text-color);
+    padding: 0.6rem 1.4rem;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+    white-space: nowrap;
+  }
+  
+  nav .left_nav .products:hover {
+    background: rgba(245, 158, 11, 0.1);
+    color: var(--main-color);
+  }
+  
+ 
+  .input_sea {
+    position: relative;
+    flex: 1;
+    max-width: 400px;
+  }
+  
+  .input_sea input {
+    width: 100%;
+    padding: 0.85rem 4rem 0.85rem 1.8rem;
+    border-radius: 12px;
+    border: 1.5px solid #e5e7eb;
+    background: var(--bg-color);
+    font-size: 1.45rem;
+    color: var(--text-color);
+    font-family: inherit;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    box-sizing: border-box;
+  }
+  
+  .input_sea input::placeholder {
+    color: #9ca3af;
+  }
+  
+  .input_sea input:focus {
+    outline: none;
+    border-color: var(--main-color);
+    box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.12);
+  }
+  
+  .search_btn {
+    position: absolute;
+    right: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 1.9rem;
+    color: #9ca3af;
+    pointer-events: none;
+    transition: color 0.2s;
+  }
+  
+  .input_sea input:focus ~ .search_btn {
+    color: var(--main-color);
+  }
+  
+  
+  nav .right_div {
+    display: flex;
+    align-items: center;
+    gap: 1.6rem;
+    flex-shrink: 0;
+  }
+  
+  nav .cart_div {
+    position: relative;
+    cursor: pointer;
+    padding: 0.5rem;
+    border-radius: 10px;
+    transition: background 0.2s;
+  }
+  
+  nav .cart_div:hover {
+    background: rgba(245, 158, 11, 0.1);
+  }
+  
+  nav .cart_div .cart {
+    font-size: 2.8rem;
+    color: var(--text-color);
+    display: block;
+  }
+  
+  nav .cart_div span {
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    background: var(--main-color);
+    color: #fff;
+    font-size: 1.1rem;
+    font-weight: 700;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  
+  nav .log_btn {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+  }
+  
+  .log_btn a {
+    font-size: 1.45rem;
+    font-weight: 600;
+    padding: 0.7rem 1.8rem;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.2s;
+    white-space: nowrap;
+  }
+  .avatar {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    overflow: hidden;
+    display: flex;
+    border: 2px solid var(--main-color);
+  }
+  
+  .avatar img {
+    width: 200%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  
+
+  .log_btn .reg {
+    color: var(--text-color);
+    border: 1.5px solid #e5e7eb;
+  }
+  
+  .log_btn .reg:hover {
+    border-color: var(--main-color);
+    color: var(--main-color);
+  }
+  
+  .log_btn .log {
+    background: var(--main-color);
+    color: #fff;
+    border: 1.5px solid var(--main-color);
+  }
+  
+  .log_btn .log:hover {
+    background: #d97706;
+    border-color: #d97706;
+  }
+  .admin-link {
+    font-size: 1.45rem;
+    font-weight: 600;
+    padding: 0.7rem 1.8rem;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.2s;
+    white-space: nowrap;
+    color: var(--main-color);
+    border: 1.5px solid var(--main-color);
+  }
+  
+  .admin-link:hover {
+    background: var(--main-color);
+    color: #fff;
+  }
+  
+  .hamburger {
+    display: none;
+    cursor: pointer;
+    padding: 0.5rem;
+    border-radius: 8px;
+    transition: background 0.2s;
+    color: var(--text-color);
+    align-items: center;
+  }
+  
+  .hamburger:hover {
+    background: rgba(245, 158, 11, 0.1);
+  }
+  
+  .hamburger span {
+    display: block;
+    width: 24px;
+    height: 2.5px;
+    background: var(--text-color);
+    border-radius: 4px;
+    transition: all 0.3s ease;
+  }
+  
+  
+  .mobile_menu {
+    display: none;
+    width: 100%;
+    order: 4;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 1rem 0;
+    border-top: 1px solid #e5e7eb;
+    overflow: hidden;
+    max-height: 0;
+    opacity: 0;
+    transition: max-height 0.35s ease, opacity 0.3s ease, padding 0.3s ease;
+  }
+  
+  .mobile_menu.open {
+    max-height: 300px;
+    opacity: 1;
+  }
+  
+  .mobile_link {
+    font-size: 1.5rem;
+    font-weight: 500;
+    padding: 0.9rem 1.4rem;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+    color: var(--text-color);
+  }
+  
+  .mobile_link:hover {
+    background: rgba(245, 158, 11, 0.1);
+    color: var(--main-color);
+  }
+  
+  .mobile_log {
+    font-size: 1.5rem;
+    font-weight: 600;
+    padding: 0.9rem 1.4rem;
+    border-radius: 10px;
+    cursor: pointer;
+    background: var(--main-color);
+    color: #fff;
+    text-align: center;
+    transition: background 0.2s;
+  }
+  
+  .mobile_log:hover {
+    background: #d97706;
+  }
+  
+ 
+  @media (max-width: 600px) {
+    .hamburger {
+      display: flex !important;
+    }
+  
+    .mobile_menu {
+      display: flex;
+    }
+    .admin-link {
+      display: none !important;
+    }
+  
+    .log_btn .reg,
+    .log_btn .log,
+    .left_nav .products {
+      display: none;
+    }
+    nav .container {
+      padding: 1rem 1.6rem;
+    }
+  
+    nav .left_nav .products {
+      display: none; 
+    }
+  
+    nav .left_nav .title {
+      font-size: 2rem;
+    }
+  
+    .log_btn .reg {
+      display: none; 
+    }
+  
+    .log_btn .log {
+      padding: 0.6rem 1.4rem;
+      font-size: 1.3rem;
+    }
+  
+    nav .cart_div .cart {
+      font-size: 2.4rem;
+    }
+  }
+
+  
+ 
+  @media (max-width: 900px) {
+    nav .container {
+      flex-wrap: wrap;
+      padding: 1.2rem 2rem;
+      gap: 1.2rem;
+    }
+  
+    .input_sea {
+      order: 3;
+      max-width: 100%;
+      width: 100%;
+      flex: unset;
+    }
+  
+    nav .left_nav {
+      flex: 1;
+    }
+  }
+  
+ 

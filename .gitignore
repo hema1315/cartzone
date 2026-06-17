@@ -1,0 +1,18 @@
+# Node Modules
+node_modules/
+Front-End/node_modules/
+Front-End/my-app/node_modules/
+
+
+# Environment Variables
+.env
+
+# Build Files
+Front-End/my-app/dist/
+
+public/uploads/
+
+# cache
+Front-End/my-app/.cache/
+#api
+api/

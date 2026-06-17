@@ -1,0 +1,23 @@
+:root {
+  --bg-color: #f9fafb;
+  --second-bg-color: #ffffff;
+  --text-color: #111827;
+  --main-color: #f59e0b;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  scroll-behavior: smooth;
+  font-family: "Poppins";
+}
+html {
+  font-size: 60%;
+  overflow-x: hidden;
+}
+.container{
+  width: 85%;
+  margin:0 auto;
+  max-width: 1350px;
+}

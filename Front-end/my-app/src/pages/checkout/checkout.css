@@ -1,0 +1,317 @@
+:root {
+    --bg-color: #f9fafb;
+    --second-bg-color: #ffffff;
+    --text-color: #111827;
+    --main-color: #f59e0b;
+  }
+  
+  /* ─── Page ─────────────────────────────────────────── */
+  .checkout-page {
+    min-height: 100vh;
+    background: var(--bg-color);
+    padding: 2.5rem 1rem 4rem;
+    font-family: "Segoe UI", sans-serif;
+  }
+  
+  /* ─── Layout ────────────────────────────────────────── */
+  .checkout-layout {
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 340px;
+    gap: 1.5rem;
+    align-items: start;
+  }
+  
+  /* ─── Heading ───────────────────────────────────────── */
+  .checkout-heading {
+    max-width: 900px;
+    margin: 0 auto 1.5rem;
+  }
+  
+  .checkout-heading h2 {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--text-color);
+    margin: 0 0 4px;
+  }
+  
+  .checkout-heading p {
+    font-size: 13px;
+    color: #9ca3af;
+    margin: 0;
+  }
+  
+  /* ─── Cards ─────────────────────────────────────────── */
+  .checkout-card {
+    background: var(--second-bg-color);
+    border-radius: 16px;
+    border: 1px solid #f3f4f6;
+    padding: 1.75rem;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+  }
+  
+  .checkout-card-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-color);
+    margin: 0 0 1.25rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #f3f4f6;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .checkout-card-title svg {
+    color: var(--main-color);
+  }
+  
+  /* ─── Form ──────────────────────────────────────────── */
+  .checkout-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+  
+  .form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  
+  .form-field label {
+    font-size: 12px;
+    font-weight: 500;
+    color: #6b7280;
+    letter-spacing: 0.3px;
+  }
+  
+  .form-field input {
+    padding: 10px 13px;
+    border-radius: 10px;
+    border: 1.5px solid #e5e7eb;
+    font-size: 14px;
+    color: var(--text-color);
+    background: var(--bg-color);
+    outline: none;
+    transition: border-color 0.2s, background 0.2s;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  
+  .form-field input:focus {
+    border-color: var(--main-color);
+    background: var(--second-bg-color);
+  }
+  
+  .form-field input::placeholder {
+    color: #d1d5db;
+  }
+  
+  /* ─── Error ─────────────────────────────────────────── */
+  .checkout-error {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: #fef2f2;
+    border: 1px solid #fca5a5;
+    border-radius: 10px;
+    padding: 10px 14px;
+    font-size: 13px;
+    color: #dc2626;
+    margin-bottom: 0.5rem;
+  }
+  
+  /* ─── Summary Card ──────────────────────────────────── */
+  .summary-card {
+    background: var(--second-bg-color);
+    border-radius: 16px;
+    border: 1px solid #f3f4f6;
+    padding: 1.75rem;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 1.5rem;
+  }
+  
+  .summary-card-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-color);
+    margin: 0 0 1.25rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #f3f4f6;
+  }
+  
+  .summary-items {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 1.25rem;
+  }
+  
+  .summary-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .summary-item-img {
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    object-fit: contain;
+    background: var(--bg-color);
+    flex-shrink: 0;
+    border: 1px solid #f3f4f6;
+    padding: 2px;
+  }
+  
+  .summary-item-info {
+    flex: 1;
+    min-width: 0;
+  }
+  
+  .summary-item-name {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--text-color);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  
+  .summary-item-qty {
+    font-size: 12px;
+    color: #9ca3af;
+    margin-top: 1px;
+  }
+  
+  .summary-item-price {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-color);
+    flex-shrink: 0;
+  }
+  
+  .summary-divider {
+    border: none;
+    border-top: 1px solid #f3f4f6;
+    margin: 1rem 0;
+  }
+  
+  .summary-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    color: #6b7280;
+    margin-bottom: 8px;
+  }
+  
+  .summary-row:last-of-type {
+    margin-bottom: 0;
+  }
+  
+  .summary-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid #f3f4f6;
+  }
+  
+  .total-label {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--text-color);
+  }
+  
+  .total-amount {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--main-color);
+  }
+  
+  /* ─── Place Order Button ────────────────────────────── */
+  .btn-place-order {
+    width: 100%;
+    padding: 13px;
+    border-radius: 12px;
+    border: none;
+    background: var(--main-color);
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 1.25rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: background 0.2s, opacity 0.2s, transform 0.15s;
+  }
+  
+  .btn-place-order:hover:not(:disabled) {
+    background: #d97706;
+    transform: translateY(-1px);
+  }
+  
+  .btn-place-order:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+  }
+  
+  /* ─── Spinner ───────────────────────────────────────── */
+  .spinner {
+    width: 16px;
+    height: 16px;
+    border: 2px solid rgba(255, 255, 255, 0.4);
+    border-top-color: #fff;
+    border-radius: 50%;
+    animation: spin 0.7s linear infinite;
+  }
+  
+  @keyframes spin {
+    to { transform: rotate(360deg); }
+  }
+  
+  /* ─── Responsive ────────────────────────────────────── */
+  @media (max-width: 720px) {
+    .checkout-layout {
+      grid-template-columns: 1fr;
+    }
+  
+    .summary-card {
+      position: static;
+    }
+  
+    .form-row {
+      grid-template-columns: 1fr;
+    }
+  
+    .checkout-card {
+      padding: 1.25rem;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .checkout-page {
+      padding: 1.5rem 0.75rem 3rem;
+    }
+  
+    .checkout-heading h2 {
+      font-size: 18px;
+    }
+  
+    .btn-place-order {
+      font-size: 14px;
+      padding: 12px;
+    }
+  }
